@@ -1,0 +1,21 @@
+# Entornos virtuales y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Archivos temporales de Microsoft Excel
+~$*.xlsx
+~$*.xlsb
+~$*.xlsm
+
+# Archivos generados al ejecutar pruebas locales
+output/
+*.log
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
